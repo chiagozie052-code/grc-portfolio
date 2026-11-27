@@ -34,12 +34,22 @@ Harbor Lane Pet Clinic is the made-up company I use in every topic. Using one co
 | **Clinic Wi-Fi** | Staff network plus a guest network in waiting rooms | IT contractor |
 | **Payroll service** (cloud) | Pays staff | Finance lead |
 
+## The AI they use
+
+Because the course covers AI governance in every module, Harbor Lane uses two AI tools with very different stakes:
+
+| AI system | What it does | Why it matters |
+|---|---|---|
+| **"Ask Harbor" chatbot** on the booking website | Answers owner questions (opening hours, prices, "should I bring my dog in?") using a vendor's AI model | Low-to-medium stakes, but it talks to the public and could give bad advice or leak details typed into it |
+| **X-ray reading assistant** (bought from a vendor) | Flags possible fractures and problems on pet X-rays for the vet to check | High stakes: it sits in a medical decision, so a wrong answer can hurt an animal |
+
 ## How the clinic works day to day
 
 - Front-desk staff share a login on some PCs because shifts change fast.
 - Vets look up records on laptops they sometimes take home.
 - The IT contractor sets up new staff and is *supposed* to remove leavers.
 - Backups of PawTrack are handled by the vendor. Files in Microsoft 365 have no separate backup.
+- Nobody formally approved the two AI tools; the owner signed up after a sales demo.
 - Nobody owns "security" as a job. The operations manager is the closest thing.
 
 These details are on purpose: they give each topic something real to find.

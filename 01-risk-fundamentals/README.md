@@ -1,4 +1,13 @@
-# 01 – Risk vocabulary
+# 01 – Risk fundamentals, and where AI fits
+
+| Part | Status |
+|---|---|
+| The five risk words (this page) | ✅ Done |
+| What frameworks give you | ⏳ Coming soon |
+| Why passing an audit does not mean low risk | ⏳ Coming soon |
+| Why AI became its own risk category | ⏳ Coming soon |
+
+---
 
 ## What I learned
 
