@@ -8,9 +8,15 @@ For each module I write down what I learned in plain words, then apply it to one
 
 ## About me
 
-*(Write a few sentences about yourself here: your background, why you're moving into GRC, what you're aiming for, and any certifications or degrees.)*
+I'm an IT analyst at Vanguard, moving into Governance, Risk and Compliance. Before this I worked in IT support at Santander Bank and H&R Block, so my whole career has been in regulated financial services.
 
-📫 *(Optional: LinkedIn link or other contact)*
+IT support is often where security controls actually happen. Creating and removing user accounts, resetting access, checking who someone is before helping them, and keeping clear ticket records are all real controls that auditors test. This portfolio is where I take that hands-on view and learn the risk and governance side: how risks are found, scored, treated and reported.
+
+- **Certifications:** CompTIA Security+
+- **Currently studying:** Risk Management and AI Governance bootcamp
+- **Looking for:** entry-level GRC, IT risk, or IT audit roles
+
+📫 [Connect with me on LinkedIn](https://www.linkedin.com/in/chiagozieokafor/)
 
 ## How each module is laid out
 
