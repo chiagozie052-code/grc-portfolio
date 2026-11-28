@@ -26,7 +26,7 @@ Harbor Lane Pet Clinic is the made-up company I use in every topic. Using one co
 
 | System | What it does | Who looks after it |
 |---|---|---|
-| **PawTrack** (cloud practice-management app) | Appointments, pet records, invoices, owner contact details | Vendor hosts it; clinic manages user accounts |
+| **PawTrack** (cloud practice-management app) | Appointments, pet records, invoices, owner contact details | Vendor hosts it; staff sign in with their Microsoft 365 account |
 | **Online booking website** | Owners book visits and pay deposits | Small web agency |
 | **Card terminals + online payment provider** | Takes card payments | Payment provider |
 | **Microsoft 365** | Email, Teams, file storage | IT contractor |

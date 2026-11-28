@@ -1,13 +1,13 @@
 # 02 – Assets and criticality
 
-🟡 **In progress (1 of 4)**
+🟡 **In progress (2 of 4)**
 
 Which assets matter most, where one failure can take everything down, and what an AI system is actually made of.
 
 | Part | Status |
 |---|---|
 | [1. What makes an asset critical](1-what-makes-an-asset-critical.md) | ✅ Done |
-| 2. Finding the single point of failure | ⏳ Coming soon |
+| [2. Finding the single point of failure](2-single-point-of-failure.md) | ✅ Done |
 | 3. What an AI system is made of | ⏳ Coming soon |
 | 4. Two AI systems, two different tiers | ⏳ Coming soon |
 
