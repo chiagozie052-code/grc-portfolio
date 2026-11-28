@@ -6,7 +6,7 @@ The basics every other module builds on: the words risk people use, the framewor
 |---|---|
 | [1. The five risk words](1-five-risk-words.md) | ✅ Done |
 | [2. What the big risk frameworks are for](2-risk-frameworks.md) | ✅ Done |
-| 3. Why passing an audit does not mean low risk | ⏳ Coming soon |
+| [3. Passing an audit does not mean low risk](3-audit-vs-risk.md) | ✅ Done |
 | 4. Why AI became its own risk category | ⏳ Coming soon |
 
 Each part follows the same four sections: *What I learned*, *My example* (using [Harbor Lane Pet Clinic](../00-company)), *How I applied it*, and *Common mistake*.

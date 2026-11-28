@@ -32,7 +32,7 @@ Every module page uses the same four parts:
 | # | Module | Status |
 |---|---|---|
 | 00 | [The company: Harbor Lane Pet Clinic](00-company) | ✅ Done |
-| 01 | [Risk fundamentals, and where AI fits](01-risk-fundamentals) | 🟡 In progress (2 of 4) |
+| 01 | [Risk fundamentals, and where AI fits](01-risk-fundamentals) | 🟡 In progress (3 of 4) |
 | 02 | [Assets and criticality](02-assets-and-criticality) | ⏳ Coming soon |
 | 03 | [Threat modeling](03-threat-modeling) | ⏳ Coming soon |
 | 04 | [Vulnerability and gap analysis](04-vulnerability-and-gap-analysis) | ⏳ Coming soon |
