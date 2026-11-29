@@ -1,6 +1,6 @@
 # 03 – Threat modeling
 
-
+✅ **Module complete.**
 
 Structured ways to list what could go wrong, including threats across an AI system's life, and turning a threat into a risk register line.
 
