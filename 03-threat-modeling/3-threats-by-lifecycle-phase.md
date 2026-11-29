@@ -1,4 +1,4 @@
-# 03.3 – Threats across an AI system's life
+# 03.3 – Threats by lifecycle phase
 
 [← Back to Module 03](README.md)
 
