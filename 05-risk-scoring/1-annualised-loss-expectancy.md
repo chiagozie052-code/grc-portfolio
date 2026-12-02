@@ -4,35 +4,35 @@
 
 ## What I learned
 
-My everyday picture is **car insurance**. Before an insurer sets your premium, it does a simple sum:
+My everyday picture is a **cracked phone screen**.
 
-- Writing off a car costs **$20,000**.
-- The average driver writes off a car about **once every twenty years**.
-- So the fair yearly charge for that risk is **$20,000 ÷ 20 = $1,000 a year**.
+- A new screen costs **$300** to fix.
+- I crack my screen about **once every 2 years**.
+- So, on average, cracked screens cost me **$300 × 0.5 = $150 a year**.
 
-Charge less and the insurer slowly loses money. Charge more and a competitor undercuts them. Nobody thinks this means you'll have exactly $1,000 of claims every year. Most years you have nothing, and one year you might lose the whole car. But **averaged over lots of drivers and lots of years, $1,000 is the honest price of that risk.**
+That doesn't mean I'll spend exactly $150 every year. Most years I spend nothing, and one year I spend $300. But over many years, **$150 a year is the fair average price of that risk.** Now I can decide things with it: a **$40-a-year** tough case that stops most cracks is worth it, because it saves me much more than it costs.
 
 Risk work uses the same three ideas, with formal names:
 
-| Term | Plain meaning | Car version |
+| Term | Plain meaning | Phone version |
 |---|---|---|
-| **SLE** – Single Loss Expectancy | What **one** bad event costs | The price of the car: $20,000 |
-| **ARO** – Annual Rate of Occurrence | How many times a **year** you expect it | Once every 20 years = **0.05** |
-| **ALE** – Annualised Loss Expectancy | **SLE × ARO**: what it costs in an **average year** | $20,000 × 0.05 = **$1,000 a year** |
+| **SLE** – Single Loss Expectancy | What **one** bad event costs | One new screen: $300 |
+| **ARO** – Annual Rate of Occurrence | How many times a **year** you expect it | Once every 2 years = **0.5** |
+| **ALE** – Annualised Loss Expectancy | **SLE × ARO**: what it costs in an **average year** | $300 × 0.5 = **$150 a year** |
 
 Tip for ARO: "once every X years" is written as **1 ÷ X**. Once every 5 years = 0.2. Six times a year = 6.
 
-**In my own words:**
+Three things to remember:
 
-> ALE is the number that makes two very different risks comparable on the same line. A rare disaster and a frequent nuisance can both be turned into "what this costs us in an average year", and that's the only way to compare them honestly.
->
-> The decision rule is the same one an insurer uses when deciding whether to give a discount to drivers who fit a tracker. Work out the ALE before the control, work out the ALE that's left with the control, and compare the difference to what the control costs each year.
->
-> What the maths won't do is make the inputs true. How often something happens is usually a guess with a huge range, and the cost of one event is built from guesses about downtime and legal costs. That isn't a reason to refuse to put a number on it, because "high" and "medium" are guesses too, they just hide how unsure they are. It's a reason to **publish the inputs next to the answer**, so people argue about the frequency estimate instead of about whether you're believable.
+1. **ALE lets you compare things that look nothing alike.** A rare disaster and a small problem that happens all the time can both be turned into "dollars in an average year", and then you can line them up fairly.
+2. **It tells you if a fix is worth paying for.** Work out the ALE before the fix, then the ALE that's left after it. If the drop is bigger than what the fix costs each year, the fix pays for itself.
+3. **The answer is only as good as the guesses that go in.** How often something happens, and what one event costs, are usually estimates. That's not a reason to skip the numbers (a word like "high" is a guess too, it just doesn't show it). It's a reason to **show your inputs next to your answer**, so people can check and argue about the guesses, not about you.
 
 **The control rule in one line:**
 
 > **(ALE before − ALE after) > yearly cost of the control → the control pays for itself.**
+
+**My own summary:** *(to add in my own words once I've passed this lesson)*
 
 ## My example
 
