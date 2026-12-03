@@ -32,7 +32,9 @@ Three things to remember:
 
 > **(ALE before − ALE after) > yearly cost of the control → the control pays for itself.**
 
-**My own summary:** *(to add in my own words once I've passed this lesson)*
+**My own summary:**
+
+> To decide if a fix is worth paying for, I work out what the risk costs in an average year before the fix, what it still costs after the fix, and check whether that saving is bigger than what the fix costs each year. If the saving is bigger, buy it. If the price is bigger, don't.
 
 ## My example
 
@@ -100,6 +102,30 @@ Even at the **low** end of the ransomware range (SLE $40,000, ARO 0.1 → ALE $4
 3. I added a new risk to the [risk register](../risk-register) as **R-17**: front-desk staff email pet records or invoices to the wrong owner because Outlook auto-fills a similar name.
    - **Likelihood 5 × Impact 2 = 10 (Medium).** Likelihood is 5 because it already happens several times a year. Impact is 2 because each one is cheap on its own. But its **ALE is about $9,000 a year**, close to the ransomware risk, which is why it belongs on the list.
 4. My suggested next step: start a simple log of wrong-owner emails, so next year's ARO is a count instead of a memory.
+
+## Practice
+
+Two practice questions I worked through, both set at Harbor Lane.
+
+**1. Backup internet for the router.** The main clinic's router dies about **2 times a year**, and each outage costs about **$4,000** in lost bookings and card payments. A backup 4G connection costs **$1,500 a year** and cuts each outage to about **$500**.
+
+| Step | Working | Answer |
+|---|---|---|
+| ALE now | $4,000 × 2 | **$8,000** a year |
+| ALE with the backup | $500 × 2 | **$1,000** a year |
+| Saving | $8,000 − $1,000 | **$7,000** a year |
+| Decision | Costs $1,500, saves $7,000 | **Buy it.** In my words: "yes, because we're saving $5,500 a year" (the $7,000 saved minus the $1,500 it costs) |
+
+**2. Tracking and remote wipe for laptops.** A vet loses a laptop with records on it about **once every 4 years** (ARO = 1 ÷ 4 = 0.25), costing about **$12,000** each time. A tracking and remote-wipe service costs **$4,000 a year** and cuts each loss to about **$2,000**.
+
+| Step | Working | Answer |
+|---|---|---|
+| ALE now | $12,000 × 0.25 | **$3,000** a year |
+| ALE with the service | $2,000 × 0.25 | **$500** a year |
+| Saving | $3,000 − $500 | **$2,500** a year |
+| Decision | Costs $4,000, saves $2,500 | **Don't buy it.** The clinic would be $1,500 a year worse off |
+
+What I learned from question 2: the ALE is **already a yearly number**. $3,000 isn't "every 4 years", it's the $12,000 loss spread across those 4 years. Checking over 4 years gives the same answer: without the service, one loss = $12,000; with it, 4 × $4,000 + $2,000 = $18,000, so $6,000 more over 4 years ($1,500 a year).
 
 ## Common mistake
 
