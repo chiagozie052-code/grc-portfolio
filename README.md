@@ -36,7 +36,7 @@ Every module page uses the same four parts:
 | 02 | [Assets and criticality](02-assets-and-criticality) | ✅ Done |
 | 03 | [Threat modeling](03-threat-modeling) | ✅ Done |
 | 04 | [Vulnerability and gap analysis](04-vulnerability-and-gap-analysis) | ✅ Complete |
-| 05 | [Scoring risk](05-risk-scoring) | ⏳ Coming soon |
+| 05 | [Scoring risk](05-risk-scoring) | 🟡 In progress |
 | 06 | [Controls](06-controls) | ⏳ Coming soon |
 | 07 | [Business continuity](07-business-continuity) | ⏳ Coming soon |
 | 08 | [Disaster recovery](08-disaster-recovery) | ⏳ Coming soon |
