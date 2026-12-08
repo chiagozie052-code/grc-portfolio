@@ -4,6 +4,20 @@ Each risk is written as a full sentence: **who** could cause harm, **how** (the 
 
 Scoring is simple: **Likelihood** (1 = rare, 5 = almost certain) × **Impact** (1 = minor, 5 = severe) = **Score** (out of 25). 15 and above is High, 8 to 14 is Medium, below 8 is Low.
 
+**What the numbers mean** (added in [05.2](../05-risk-scoring/2-risk-matrix.md), so every score means the same thing to everyone):
+
+| Score | Likelihood (how often) | Impact (what one event costs) |
+|---|---|---|
+| 1 | Rare: less than once every 20 years | Minor: under $1,000 |
+| 2 | Unlikely: once every 10–20 years | Moderate: $1,000–$5,000 |
+| 3 | Possible: once every 2–10 years | Significant: $5,000–$20,000 |
+| 4 | Likely: about once a year (every 1–2 years) | Major: $20,000–$50,000 |
+| 5 | Almost certain: more than once a year | Severe: over $50,000, or harm to an animal |
+
+The score is **only for sorting risks into a color** for discussion. It isn't a real amount, so "16" is not "a bit worse than 15". To decide what gets funded, compare the yearly cost (ALE, see [05.1](../05-risk-scoring/1-annualised-loss-expectancy.md)).
+
+**Accepted risks** show the owner who accepted them and the date the acceptance expires (see [05.3](../05-risk-scoring/3-risk-acceptance.md)).
+
 | ID | Risk (full sentence) | Asset | Likelihood | Impact | Score | Rating | Control | Owner | Added in |
 |---|---|---|---|---|---|---|---|---|---|
 | R-01 | A former employee whose PawTrack account was never removed could log in from home and export the 12,000-owner contact list, leading to owner notifications, lost trust and an estimated $40,000–$80,000 in costs. | PawTrack | 3 | 4 | 12 | Medium | Same-day leaver removal + monthly user review | Operations manager | [01](../01-risk-fundamentals) |
@@ -23,5 +37,6 @@ Scoring is simple: **Likelihood** (1 = rare, 5 = almost certain) × **Impact** (
 | R-15 | Because the X-ray reading assistant's vendor cannot show where its training images came from, whether they were used with permission, or whether they contain other clinics' owner details, a regulator query or a complaint about the vendor's data could force the clinic to stop using the tool suddenly, slowing X-ray reads at all three sites and leading to complaints, contract disputes and an estimated $10,000–$30,000 in costs and lost trust. | X-ray AI assistant, vendor contract | 3 | 3 | 9 | Medium | Written data-source and permission statement from the vendor + contract clause before renewal + plan to work without the tool | Practice owner | [04.3](../04-vulnerability-and-gap-analysis/3-ai-assessment-methods.md) |
 | R-16 | Because the X-ray reading assistant's vendor pushes model updates with no clinic approval and no record of which version is running, a bad update could start missing fractures and the clinic could not tell which update caused it, roll back to the last good version, or show which version read a given X-ray when an owner complains, leading to harm to a pet, a board complaint the clinic can't answer and an estimated $15,000–$40,000 in costs and lost trust. | X-ray AI assistant, vendor updates | 3 | 4 | 12 | Medium | Vendor notice before updates + clinic version log + contract right to roll back | Practice owner | [04.4](../04-vulnerability-and-gap-analysis/4-writing-gap-findings.md) |
 | R-17 | Because front-desk staff email from Outlook with owner addresses auto-filled and no warning before sending outside the clinic, a pet's medical record or an invoice could go to the wrong owner, which already happens about 6 times a year at roughly $1,500 each (apology, bill credit, privacy check and possible report), an average of about $9,000 a year (ALE), with a rare bad case costing up to $5,000. | Microsoft 365 email, owner records | 5 | 2 | 10 | Medium | Outlook warning for attachments sent outside the clinic + auto-fill off for owner addresses + log of wrong-owner emails (~$1,200/yr) | Operations manager (fix by IT contractor) | [05.1](../05-risk-scoring/1-annualised-loss-expectancy.md) |
+| R-18 | Because the online booking website runs on a single hosting server with no backup host, a failure at the host could take online booking offline for up to 2 days, losing bookings from owners who go elsewhere and swamping the front desk with calls, costing about $3,000 a day (around $6,000 per outage, roughly $2,000 a year on average). | Online booking website, web hosting | 3 | 3 | 9 | Medium | **Accepted until Dec 31, 2027** (backup host ~$4,800/yr not funded). Reviewed every 3 months or sooner if more than 2 outages a year, costs above estimate, or recovery over 2 days. Phone + paper booking fallback, tested once | Operations manager (fix by web agency) | [05.3](../05-risk-scoring/3-risk-acceptance.md) |
 
 New risks are added here as each topic is completed.
