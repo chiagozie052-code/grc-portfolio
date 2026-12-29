@@ -66,7 +66,7 @@ At [Harbor Lane Pet Clinic](../00-company), the **X-ray reading assistant** flag
 
 ## How I applied it
 
-1. I wrote a **one-page fallback plan** for the X-ray assistant: fail closed, sickest pets first, a second vet on call, and the partner clinic for the overflow.
+1. I set out the **fallback plan** for the X-ray assistant: fail closed, sickest pets first, a second vet on call, and the partner clinic for the overflow.
 2. I named **who decides**: the practice owner signs off "fail closed" in advance. The vendor doesn't choose it, and neither does the IT contractor.
 3. I set a **practice run twice a year**: switch the assistant off for a morning and see if the line keeps moving.
 4. I checked the [risk register](../risk-register) for overlap:
