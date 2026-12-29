@@ -38,7 +38,7 @@ Every module page uses the same four parts:
 | 04 | [Vulnerability and gap analysis](04-vulnerability-and-gap-analysis) | ✅ Complete |
 | 05 | [Scoring risk](05-risk-scoring) | 🟡 In progress |
 | 06 | [Controls](06-controls) | 🟡 In progress |
-| 07 | [Business continuity](07-business-continuity) | ⏳ Coming soon |
+| 07 | [Business continuity](07-business-continuity) | 🟡 In progress |
 | 08 | [Disaster recovery](08-disaster-recovery) | ⏳ Coming soon |
 | 09 | [Compliance mapping](09-compliance-mapping) | ⏳ Coming soon |
 | 10 | [Risk treatment and budget](10-treatment-and-budget) | ⏳ Coming soon |

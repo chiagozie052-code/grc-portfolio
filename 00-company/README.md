@@ -48,7 +48,7 @@ Because the course covers AI governance in every module, Harbor Lane uses two AI
 - Front-desk staff share a login on some PCs because shifts change fast.
 - Vets look up records on laptops they sometimes take home.
 - The IT contractor sets up new staff and is *supposed* to remove leavers.
-- Backups of PawTrack are handled by the vendor. Files in Microsoft 365 have no separate backup.
+- Backups of PawTrack are handled by the vendor, once a night at 1 a.m. Files in Microsoft 365 have no separate backup.
 - Nobody formally approved the two AI tools; the owner signed up after a sales demo.
 - Nobody owns "security" as a job. The operations manager is the closest thing.
 
