@@ -70,9 +70,9 @@ Likelihood goes across, impact goes up. Each box shows the color and which regis
 
 | Impact ↓ / Likelihood → | 1 Rare | 2 Unlikely | 3 Possible | 4 Likely | 5 Almost certain |
 |---|---|---|---|---|---|
-| **5 Severe** | 🟢 | 🟠 R-12 | 🔴 R-04, R-06, R-10, R-16 | 🔴 R-11 | 🔴 |
+| **5 Severe** | 🟢 | 🟠 R-12 | 🔴 R-04, R-06, R-09, R-10, R-16 | 🔴 R-11 | 🔴 |
 | **4 Major** | 🟢 | 🟠 | 🟠 R-01, R-05, R-07, R-13, R-14 | 🔴 R-02 | 🔴 |
-| **3 Significant** | 🟢 | 🟢 | 🟠 R-03, R-08, R-09, R-15, R-18 | 🟠 | 🔴 |
+| **3 Significant** | 🟢 | 🟢 | 🟠 R-03, R-08, R-15, R-18 | 🟠 | 🔴 |
 | **2 Moderate** | 🟢 | 🟢 | 🟢 | 🟠 | 🟠 R-17 |
 | **1 Minor** | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 |
 
@@ -80,11 +80,11 @@ Likelihood goes across, impact goes up. Each box shows the color and which regis
 
 *This picture covers R-01 to R-18, the risks on the register when I drew it. Later ones are in the [risk register](../risk-register).*
 
-**Correction, December 29, 2026:** R-06, R-11, R-12 and R-16 all describe harm to an animal, which my own scale counts as impact 5, but I had scored them 4. I raised all four to 5. R-06 and R-16 moved from Medium to High.
+**Correction, December 29, 2026:** R-06, R-09, R-11, R-12 and R-16 all describe harm to an animal, which my own scale counts as impact 5, but I had scored R-09 as 3 and the others as 4. I raised all five to 5. R-06, R-09 and R-16 moved from Medium to High.
 
 **Checking it's monotonic:** I read along every row (left to right) and up every column (bottom to top). The color never gets calmer as you move toward more likely or more severe. ✅ The rule holds.
 
-**What the picture does well:** in one glance, the practice owner can see that six risks are red (R-02, R-04, R-06, R-10, R-11, R-16) and the rest are orange. That's the shortlist for the next meeting.
+**What the picture does well:** in one glance, the practice owner can see that seven risks are red (R-02, R-04, R-06, R-09, R-10, R-11, R-16) and the rest are orange. That's the shortlist for the next meeting.
 
 ### 3. Where the colors would mislead (two reds aren't equal)
 
@@ -103,7 +103,7 @@ Same color, same box, but R-10 costs the clinic **two and a half times** as much
 
 1. I **defined the scales** with real numbers (how often, and how many dollars) and added them to the top of the [risk register](../risk-register), so "likely" means the same thing to everyone who reads it.
 2. I drew Harbor Lane's **5 × 5 matrix** with every register risk in its box, and **checked it's monotonic**.
-3. I used it to **pick what gets discussed** (the six red risks first), and used **ALE** to compare risks for funding, which showed R-10 costs more than R-04 even though they share a box.
+3. I used it to **pick what gets discussed** (the seven red risks first), and used **ALE** to compare risks for funding, which showed R-10 costs more than R-04 even though they share a box.
 4. I added a note to the register: the score (likelihood × impact) is **only for sorting into a color**. It isn't a measure of how much one risk is worse than another.
 
 ## Common mistake
