@@ -93,6 +93,29 @@ At [Harbor Lane Pet Clinic](../00-company), the PawTrack vendor copies the datab
 
 If the fixes cost more than they're worth, the honest choice is to **change the target and accept the risk on the record** ([05.3](../05-risk-scoring/3-risk-acceptance.md)), not to leave a 1-hour promise in the plan that nobody can keep.
 
+## Practice
+
+*The numbers here are made up for this exercise only. They aren't part of the clinic's real setup: [R-18](../risk-register) covers a different problem, the website's hosting server failing for up to 2 days.*
+
+**The question:** the clinic's booking website is copied every 6 hours, and a restore takes 2 hours. The targets are an RPO of 1 hour and an RTO of 3 hours. Does it meet them?
+
+| | Target | What the setup can deliver | Met? |
+|---|---|---|---|
+| **RPO** (data lost) | 1 hour | Up to 6 hours | ❌ No |
+| **RTO** (time down) | 3 hours | 2 hours | ✅ Yes |
+
+**My answer:**
+
+> Since the clinic's booking website is copied every 6 hours, it doesn't meet the target RPO of 1 hour. To meet it, it needs more frequent backups: at least one every hour.
+
+The 2-hour restore already meets the RTO, so no money is needed there.
+
+**The trap:** a salesperson says, "Our new storage cuts your restore from 2 hours to 30 minutes, so your backup problem is solved." What do I tell the clinic manager?
+
+> A faster restore doesn't solve the backup problem. Even though the system is back up in 30 minutes, every booking added since the last copy is still lost, and that could be up to 6 hours of bookings.
+
+**What I tightened up:** I first said *all the saved data* would be lost. The saved data is the part that **comes back**. What's gone is whatever was added **after** the last copy.
+
 ## Common mistake
 
 **Buying speed to fix data loss.** Faster restores help the RTO only. Data that was never copied can't be restored at any speed.
