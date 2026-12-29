@@ -35,7 +35,7 @@ Example: hidden instructions inside documents the AI **looks up while answering*
 
 1. I sorted Harbor Lane's AI threats into the four phases (table above), so each one goes to the team that can actually fix it.
 2. I made sure the chatbot's hidden-instruction threat is filed as **operation**, pointing at the web agency and the pages the chatbot reads. Filing it as "training" would send it to the model vendor, who would say they never trained on our pages, and it would die there.
-3. I added the governance gap to the [risk register](../risk-register) as **R-11**: no owner and no monitoring for either AI tool. It scores **High (16)**, higher than any single AI threat on its own, because it's what lets all of them go unnoticed.
+3. I added the governance gap to the [risk register](../risk-register) as **R-11**: no owner and no monitoring for either AI tool. It scores **High (20)**, higher than any single AI threat on its own, because it's what lets all of them go unnoticed.
 
 ## Common mistake
 
