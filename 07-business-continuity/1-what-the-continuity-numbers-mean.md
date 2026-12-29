@@ -68,6 +68,22 @@ The harm jumps between 3 and 6 hours. So the **MTD is 6 hours** and the **RTO is
 3. I compared the PawTrack limit with what [part 2](2-reading-a-schedule-against-a-target.md) found. A full recovery takes about **7 hours**. That misses the 3-hour RTO and also goes past the **6-hour MTD**, so there's no margin left at all.
 4. I checked the [risk register](../risk-register). That gap is already recorded as **R-21**, so I **didn't add a new risk**.
 
+## Practice
+
+*The 8-hour figure is made up for this exercise only. It isn't one of the clinic's real targets.*
+
+**The question:** the clinic says it can survive **8 hours** without card payments before the damage is too much. The IT contractor sets the RTO at **8 hours**. What's wrong with that, and what would I suggest?
+
+**My answer:**
+
+> What's wrong is that 8 hours is the MTD, and the RTO should be shorter than the MTD. So I would make the RTO shorter, to lessen the damage.
+
+**What feedback added to my answer:**
+
+- **Give a number.** For example, a **4-hour RTO** leaves **4 hours of margin** before the 8-hour limit.
+- **Say why the margin matters.** Something can go wrong during the recovery itself, like a restore that fails the first time. With no margin, any delay goes straight past the limit.
+- **Say who decides.** The business should set the target, not the IT contractor. The contractor's part is to say what a 4-hour target would take and cost.
+
 ## Common mistake
 
 **Setting the RTO equal to the MTD.** That leaves no margin. One late phone call and the clinic is past the point it said it couldn't accept.
