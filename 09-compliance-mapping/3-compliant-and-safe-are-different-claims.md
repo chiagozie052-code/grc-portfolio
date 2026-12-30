@@ -72,6 +72,22 @@ More forms wouldn't help the rabbit. More careful vets wouldn't help with the co
    - **"Safe but can't prove it" wasn't covered.** R-20 is close, but it's the opposite: controls that are on paper with no sign anyone does them. Here the work is done and the paper is missing. I added it as **R-24**.
    - **Likelihood 3 × Impact 3 = 9 (Medium).** Likelihood 3 (possible: a complaint like this about once every 2–10 years). Impact 3 because I estimate $5,000–$20,000 for legal help, staff time and lost trust. It isn't a 5, because the missing note doesn't hurt an animal. A missed fracture does, and R-06 already counts that.
 
+## Practice
+
+**The question:** the clinic owner says, "We passed our audit, so we're safe." What would I say back?
+
+**My answer:**
+
+> Passing the audit doesn't mean it's safe, because an audit is only assessed on its scope. It's tested on a specific set of data, so something might not have been covered. Also, things can change over time. And just because the control is there doesn't mean it has been proven to handle a real problem.
+
+**What makes the answer work:** it names all three gaps from [01.3](../01-risk-fundamentals/3-audit-vs-risk.md): **scope** (what was looked at), **time** (what has changed since) and **depth** (whether the control really works).
+
+**What feedback added to my answer:**
+
+- **Give the owner one example they'll recognize.** "Our card-payment check never looked at the X-ray assistant, so it can't tell us what happens when a rabbit comes in."
+- **Finish with a next step.** "Let's keep the pass, and also list what it didn't cover."
+- **Remember the other direction.** This answer covers compliant but not safe. The clinic also has the opposite gap: vets double-check X-rays, but there's no record to prove it.
+
 ## Common mistake
 
 **"We meet the regulations, so the risk work is finished."** The rules cover what their authors thought of. The rabbit wasn't on the list.
