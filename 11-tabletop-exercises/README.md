@@ -1,12 +1,12 @@
 # 11 – Tabletop exercises
 
-🟡 **In progress (1 done)**
+🟡 **In progress (2 done)**
 
 Running practice scenarios that force real decisions, capturing findings, and feeding them back into the risk assessment.
 
 | Part | Status |
 |---|---|
-| 1. What a tabletop can establish | ⏳ Coming soon |
+| [1. What a tabletop can establish](1-what-a-tabletop-can-establish.md) | ✅ Done |
 | [2. Designing injects that force decisions](2-designing-injects-that-force-decisions.md) | ✅ Done |
 
 More parts will be added as I pass each lesson.
