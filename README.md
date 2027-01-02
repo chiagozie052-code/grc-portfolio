@@ -2,7 +2,7 @@
 
 > **Everything here is made up.** The company, people, systems and numbers are fictional. No real employer, customer or course material is used.
 
-This repository is my record of my **Governance, Risk and Compliance (GRC)** training. I'm working through a bootcamp on **Risk Management and AI Governance**, which teaches traditional risk work and AI governance side by side: risk vocabulary, assets, threat modeling, gap analysis, risk scoring, controls, continuity and recovery, compliance, budgeting, tabletop exercises, and deciding whether an AI system is safe to launch.
+This repository is my record of my **Governance, Risk and Compliance (GRC)** training. I completed a bootcamp on **Risk Management and AI Governance**, which taught traditional risk work and AI governance side by side: risk vocabulary, assets, threat modeling, gap analysis, risk scoring, controls, continuity and recovery, compliance, budgeting, tabletop exercises, and deciding whether an AI system is safe to launch.
 
 For each module I write down what I learned in plain words, then apply it to one fictional company, **[Harbor Lane Pet Clinic](00-company)**, so every module builds on the last.
 
@@ -13,7 +13,7 @@ I'm an IT analyst at Vanguard, moving into Governance, Risk and Compliance. Befo
 IT support is often where security controls actually happen. Creating and removing user accounts, resetting access, checking who someone is before helping them, and keeping clear ticket records are all real controls that auditors test. This portfolio is where I take that hands-on view and learn the risk and governance side: how risks are found, scored, treated and reported.
 
 - **Certifications:** CompTIA Security+
-- **Currently studying:** Risk Management and AI Governance bootcamp
+- **Completed:** Risk Management and AI Governance bootcamp (January 2027)
 - **Looking for:** entry-level GRC, IT risk, or IT audit roles
 
 📫 [Connect with me on LinkedIn](https://www.linkedin.com/in/chiagozieokafor/)
