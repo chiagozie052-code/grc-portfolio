@@ -39,7 +39,7 @@ Every module page uses the same four parts:
 | 05 | [Scoring risk](05-risk-scoring) | 🟡 In progress |
 | 06 | [Controls](06-controls) | 🟡 In progress |
 | 07 | [Business continuity](07-business-continuity) | 🟡 In progress |
-| 08 | [Disaster recovery](08-disaster-recovery) | 🟡 In progress |
+| 08 | [Disaster recovery](08-disaster-recovery) | ✅ Complete |
 | 09 | [Compliance mapping](09-compliance-mapping) | ✅ Complete |
 | 10 | [Risk treatment and budget](10-treatment-and-budget) | ✅ Complete |
 | 11 | [Tabletop exercises](11-tabletop-exercises) | ✅ Complete |
