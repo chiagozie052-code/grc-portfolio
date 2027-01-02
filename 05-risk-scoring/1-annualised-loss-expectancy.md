@@ -95,6 +95,8 @@ These are guesses, so I'm showing them with their ranges. If someone disagrees w
 
 Even at the **low** end of the ransomware range (SLE $40,000, ARO 0.1 → ALE $4,000), the backup and patching still save more than their $3,000 cost. So the decision holds up even if my guesses are too high.
 
+**Update, January 2, 2027:** the $3,000 was only the quoted price. With staff time and testing added, I estimate about $6,850 a year. It's still worth it on my best guess, but **not** at the low end. See [10.2](../10-treatment-and-budget/2-what-a-control-really-costs.md).
+
 ## How I applied it
 
 1. I priced an existing risk (R-04, ransomware) and a new one (R-17) in dollars per year instead of only High/Medium/Low, showing the SLE, ARO and ALE for each.
