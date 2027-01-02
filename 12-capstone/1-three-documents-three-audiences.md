@@ -43,9 +43,9 @@ I checked what this portfolio already has for each of the three:
 
 | Document | Do I have it? | What's missing |
 |---|---|---|
-| **Register** | Yes, the [risk register](../risk-register) has 26 risks. Every one has an owner and a control, and the X-ray assistant and chatbot risks are scored on the same scale as the rest | **Review dates.** Only R-18 has a review schedule and an end date, because it was formally accepted. The other 25 have none |
+| **Register** | Yes, the [risk register](../risk-register) has 27 risks. Every one has an owner and a control, and the X-ray assistant and chatbot risks are scored on the same scale as the rest | **Review dates.** Only R-18 has a review schedule and an end date, because it was formally accepted. The other 26 have none |
 | **Report** | **Not yet.** The pieces are spread across the modules, but I haven't written a full clinic report | The whole document: what was covered, how, and what wasn't |
-| **Executive summary** | Partly. [10.4](../10-treatment-and-budget/4-asking-an-executive-for-a-decision.md) asks the practice owner for a decision on R-04 | It covers one risk, and the request comes after the explanation |
+| **Executive summary** | Partly. [12.3](3-the-paragraph-the-board-reads.md) has the opening paragraph, and [10.4](../10-treatment-and-budget/4-asking-an-executive-for-a-decision.md) asks the practice owner for a decision on R-04 | They cover a few risks, not the whole register |
 
 Then I did three things about it:
 
@@ -58,7 +58,7 @@ Then I did three things about it:
    > - The costs and likelihoods are estimates, not figures from the clinic's own records.
    > - The tabletop examples were made up to show the method. The clinic hasn't run one.
 
-3. **Executive summary:** I moved the request in 10.4 to the front:
+3. **Executive summary:** in 10.4 the request comes after the explanation, so I tried moving it to the front:
 
    > **Decision needed today:** approve about $6,850 a year for a separate, tested backup and automatic patching, fund part of it, or sign to accept the risk.
 

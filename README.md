@@ -43,5 +43,5 @@ Every module page uses the same four parts:
 | 09 | [Compliance mapping](09-compliance-mapping) | ✅ Complete |
 | 10 | [Risk treatment and budget](10-treatment-and-budget) | ✅ Complete |
 | 11 | [Tabletop exercises](11-tabletop-exercises) | ✅ Complete |
-| 12 | [Capstone](12-capstone) | 🟡 In progress |
+| 12 | [Capstone](12-capstone) | ✅ Complete |
 | — | [Risk register](risk-register) | Grows with each module |
