@@ -40,7 +40,7 @@ Every module page uses the same four parts:
 | 06 | [Controls](06-controls) | 🟡 In progress |
 | 07 | [Business continuity](07-business-continuity) | 🟡 In progress |
 | 08 | [Disaster recovery](08-disaster-recovery) | 🟡 In progress |
-| 09 | [Compliance mapping](09-compliance-mapping) | 🟡 In progress |
+| 09 | [Compliance mapping](09-compliance-mapping) | ✅ Complete |
 | 10 | [Risk treatment and budget](10-treatment-and-budget) | ⏳ Coming soon |
 | 11 | [Tabletop exercises](11-tabletop-exercises) | ⏳ Coming soon |
 | 12 | [Capstone](12-capstone) | ⏳ Coming soon |
