@@ -70,6 +70,21 @@ The last row matters most. Even with a great contract, the pet owner never picke
 
 4. I checked the [risk register](../risk-register) and **didn't add a new risk**. R-06 already covers the missed fracture, and R-15 and R-16 already cover depending on the vendor for proof of how the tool was built and what it decided. The scores stay the same too, because choosing a treatment doesn't lower a score. Doing it does.
 
+## Practice
+
+**The question:** the clinic owner says, "We have cyber insurance, so we don't need to spend money on backups." What would I say back?
+
+**My answer:**
+
+> Cyber insurance only offsets the financial cost. In other words, it writes you a check. It doesn't handle the fixes and controls.
+
+**What makes the answer work:** it separates the two jobs. Insurance is **transfer** (it helps with the bill), and backups are **mitigate** (they make the bad day shorter). One can't do the other's job.
+
+**What would make it stronger:**
+
+- **Say what happens to the clinic.** "If ransomware locks our shared files (R-04), a check doesn't bring them back. Without a backup, invoicing and ordering could stop for up to a week."
+- **Finish with a next step.** "Let's keep the insurance, and also pay for a separate backup that we test."
+
 ## Common mistake
 
 **"We're insured, so we're covered."** The money comes later, and maybe not all of it. The pet is still hurt and the clinic still has to explain what happened.
